@@ -1,7 +1,7 @@
 1 - Requisitos de Software:
 
 
-2 - Design de Software:
+2 - Design de Software:  
 -> Fundamentos de Design de Software  
 -> Problemas Chave  em Design de Software  
 -> Estrutura de Software e Arquitetura  
@@ -12,7 +12,7 @@
 -> Ferramentas de Design de Software  
 
 
-3 - Construção de Software:
+3 - Construção de Software:  
 -> Fundamentos da Construção de Software  
 -> Gerenciamento de Construção  
 -> Considerações Práticas  
