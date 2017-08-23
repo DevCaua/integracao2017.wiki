@@ -121,7 +121,14 @@ A prática profissional de engenharia de software envolve transpor o conheciment
 
 ## 12 - Economia de Engenharia de Software:
 
-Essa área do conhecimento envolve o modelo de negócio que um produto de software será incluído, sendo que ela analisa as estratégias de inserção no mercado e, posteriormente, de comercialização do produto de software.
+Essa área do conhecimento envolve o modelo de negócio que um produto de software será incluído, sendo que ela analisa as estratégias de inserção no mercado e, posteriormente, de comercialização do produto de software.  
+
+#### Subtópicos:
+-> Fundamentos da Economia de Engenharia de Software.  
+-> Economia no Ciclo de Vida.  
+-> Risco e Incerteza.  
+-> Métodos de Análise Econômica.  
+
 
 ## 13 - Fundamentos de Computação: 
 
