@@ -52,12 +52,17 @@
 
 
 8 - Processo de Engenharia de Software:
-
-
+-> Definição do processo de software
+-> Ciclo de vida de um software
+-> Análise e melhoria contínua de processos
+-> Medição de software
+-> Ferramentas relacionadas à processo de software
 
 9 - Ferramentas e Métodos de Engenharia de Software:
-
-
+--> Modelagem
+--> Tipos de modelo
+--> Análise de modelos
+--> Métodos de engenharia de software
 
 10 - Qualidade de Software:  
 -> Fundamentos da Qualidade de Software  
@@ -67,7 +72,9 @@
 
 
 11 - Prática Profissional de Engenharia de Software:
-
+--> Profissionalismo
+--> Dinâmica de grupo e psicologia 
+--> Habilidades de comunicação
 
 
 12 - Economia de Engenharia de Software:
