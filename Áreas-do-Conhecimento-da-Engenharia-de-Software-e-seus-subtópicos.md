@@ -1,10 +1,7 @@
 
-
-# Áreas de Conhecimento da Engenharia de Software de acordo com SWEBOK 3.0
-
 ## 1 - Requisitos de Software: 
 
-Ajuda os engenheiros de software a compreender melhor o problema que irão resolver. Inclui um conjunto de tarefas que levam a um entendimento do impacto do software sobre o negócio, do que o cliente precisa e de como os usuários finais irão interagir com a aplicação.
+Ajuda os engenheiros de software a compreender melhor o problema que irão resolver. Inclui um conjunto de tarefas que levam a um entendimento do impacto do software sobre o negócio, do que o cliente precisa e de como os usuários finais irão interagir com a aplicação.  
 
 #### Sub-tópicos:
 -> Fundamentos de Requisitos de Software.  
@@ -46,12 +43,12 @@ Codificação do sistema a partir da descrição computacional da fase de projet
 O Guia trata o teste de software como uma verificação dinâmica (requer a execução do software com entradas definidas), finita (um teste exaustivo poderia demandar meses para ser realizado, devido a todas as possibilidades, logo, um subconjunto de possibilidades é feito baseando em riscos e prioridades), selecionada (o conjunto de testes deve se adequar ao problema: as possibilidades tratadas em teste devem corresponder à efetividade esperada) e esperada (o resultado do teste deve ser predeterminado, para que se saiba se o resultado foi de acordo ou não).
 
 #### Subtópicos: 
--> Fundamentos do Teste de Software 
--> Níveis de Teste 
--> Técnicas de Teste 
--> Métricas relacionadas ao Teste 
--> Processo de Teste 
--> Ferramentas de Teste de Software
+-> Fundamentos do Teste de Software  
+-> Níveis de Teste  
+-> Técnicas de Teste  
+-> Métricas relacionadas ao Teste  
+-> Processo de Teste  
+-> Ferramentas de Teste de Software  
 
 ## 5 - Manutenção de Software:
 
@@ -59,24 +56,24 @@ O SWEBOK aponta a manutenção de software como o conjunto de atividades econoic
 
 #### Subtópicos:
 
--> Fundamentos da Manutenção de Software 
--> Aspectos-chave na Manutenção de Software 
--> Processo de Manutenção 
--> Técnicas de Manutenção 
--> Ferramentas de Manutenção de Software
+-> Fundamentos da Manutenção de Software  
+-> Aspectos-chave na Manutenção de Software  
+-> Processo de Manutenção  
+-> Técnicas de Manutenção  
+-> Ferramentas de Manutenção de Software  
 
 ## 6 - Gerência de Configuração de Software:
 
 A área de GCS tem como finalidade um conjunto de atividades que são responsáveis por mater a integridade e estabilidade do projeto durante sua evolução. Tem como responsabilidade o controle de mudança, controle de versão e a integração contínua dessa forma, todo progresso e alterações que ocorrem durante o andamento do projeto são registradas e monitoradas de maneira a tingir o objetivo final da Gerência de Configuração. 
 
 #### Subtópicos:
--> Gerência dos Processos SCM 
--> Identificação da Configuração do Software 
--> Controle de Configuração de Software 
--> Contabilização do Satatus da Configuração de Software 
--> Auditoria de Configuração de Software 
--> Controle e entrega das releases do software 
--> Ferrramentas de gerenciamento da configuração do software 
+-> Gerência dos Processos GCS  
+-> Identificação da Configuração do Software  
+-> Controle de Configuração de Software  
+-> Contabilidade do Status da Configuração de Software  
+-> Auditoria de Configuração de Software  
+-> Controle e entrega das releases do software  
+-> Ferramentas de gerenciamento da configuração do software  
 
 ## 7 - Gerência de Engenharia de Software: 
 
@@ -108,10 +105,10 @@ As ferramentas e métodos de engenharia de software são utilizadas durante a ex
 É a área responsável por garantir que as necessidades e desejos explícitos e implícitos sejam assegurados contemplando as normas e requisitos de forma a satisfazer o cliente. 
 
 #### Subtópicos:
--> Fundamentos da Qualidade de Software 
--> Gerência de processo de qualidade de software 
--> Considerações práticas 
--> Ferramentas de Qualidade de Software 
+-> Fundamentos da Qualidade de Software  
+-> Gerência de processo de qualidade de software  
+-> Considerações práticas  
+-> Ferramentas de Qualidade de Software  
 
 ## 11 - Prática Profissional de Engenharia de Software:
 
@@ -132,23 +129,23 @@ Conhecimento a respeito de computadores e os principais conceitos de hardware e 
 é construído em computadores. Conhecimentos básicos de Ciências da Computação são importantes pois engenharia de software se importa a aplicação de computadores, computação e softwares para propósitos práticos, especificamente design, construção e operação. 
 
 #### Subtópicos:
--> Técnicas de Resolução de Problemas 
--> Abstração 
--> Fundamentos de Programação 
--> Princípios de Linguagens de Programação 
--> Técnicas e Ferramentas para Debug 
--> Estrutura e Representação de Dados 
--> Algoritmos e Complexidade 
--> Conceito Básico de um Sistema 
--> Arquitetura de Computadores 
--> Princípios de Compiladores 
--> Princípios de Sistemas Operacionais 
--> Princípios de Bancos de Dados e Gerenciamento de Dados 
--> Princípios de Redes de Computadores 
--> Computação paralela e distribuída 
--> Fatores do Usuário Humano 
--> Fatores do Desenvolvedor Humano 
--> Segurança em Desenvolvimento e Manutenção de Software 
+-> Técnicas de Resolução de Problemas  
+-> Abstração  
+-> Fundamentos de Programação  
+-> Princípios de Linguagens de Programação  
+-> Técnicas e Ferramentas para Debug  
+-> Estrutura e Representação de Dados  
+-> Algoritmos e Complexidade  
+-> Conceito Básico de um Sistema  
+-> Arquitetura de Computadores  
+-> Princípios de Compiladores  
+-> Princípios de Sistemas Operacionais  
+-> Princípios de Bancos de Dados e Gerenciamento de Dados  
+-> Princípios de Redes de Computadores  
+-> Computação paralela e distribuída  
+-> Fatores do Usuário Humano  
+-> Fatores do Desenvolvedor Humano  
+-> Segurança em Desenvolvimento e Manutenção de Software  
 
 ## 14 - Fundamentos de Matemática: 
 
