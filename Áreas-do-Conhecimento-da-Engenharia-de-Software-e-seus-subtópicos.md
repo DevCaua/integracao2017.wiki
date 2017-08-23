@@ -79,6 +79,15 @@ A área de GCS tem como finalidade um conjunto de atividades que são responsáv
 
 A Gerência de engenharia de software tem como objetivo monitorar as atividades, otimizar o uso de recursos e ferramentas de maneira a garantir a entrega do produto de software de acordo com os requisitos mantendo a qualidade e integridade do projeto.
 
+####subtópicos:
+-> Abertura e Definição de Escopo.  
+-> Plano de Projeto de Software.  
+-> Estruturação do Projeto.  
+-> Revisão e Avaliação.  
+-> Fechamento.  
+-> Medição de Engenharia de Software.  
+-> Ferramentas de Gerenciamento de Projeto de Software.
+
 ## 8 - Processo de Engenharia de Software: 
 
 Um processo de engenharia de software existe para ordenar o desenvolvimento de um produto de software, sendo que ele consiste em uma sequência de atividades com início e fim bem definidos. Cada atividade possui: parâmetros de entrada, de saída, formas de comunicação que serão utilizadas durante o decorrer da sua atividade e resultados esperados. É importante lembrar que um software é desenvolvido com o uso de vários processos.  
