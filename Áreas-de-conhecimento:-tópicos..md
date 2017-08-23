@@ -18,7 +18,7 @@
 
 
 6 - Gerência de Configuração de Software:
--> Gerência dos Processos SCM
+-> Gerência dos Processos SCM </br>
 -> Identificação da Configuração do Software
 -> Controle de Configuração de Software
 -> Contabilização do Satatus da Configuração de Software
