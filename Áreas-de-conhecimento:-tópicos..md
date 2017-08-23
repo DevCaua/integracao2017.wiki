@@ -9,12 +9,21 @@
 
 
 
-4 - Teste de Software:
+4 - Teste de Software:  
+-> Fundamentos do Teste de Software  
+-> Níveis de Teste  
+-> Técnicas de Teste  
+-> Métricas relacionadas ao Teste  
+-> Processo de Teste  
+-> Ferramentas de Teste de Software
 
 
-
-5 - Manutenção de Software:
-
+5 - Manutenção de Software:  
+-> Fundamentos da Manutenção de Software  
+-> Aspectos-chave na Manutenção de Software  
+-> Processo de Manutenção  
+-> Técnicas de Manutenção  
+-> Ferramentas de Manutenção de Software
 
 
 6 - Gerência de Configuração de Software:  
