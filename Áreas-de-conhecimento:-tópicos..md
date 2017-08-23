@@ -17,14 +17,14 @@
 
 
 
-6 - Gerência de Configuração de Software:
--> Gerência dos Processos SCM </br>
--> Identificação da Configuração do Software
--> Controle de Configuração de Software
--> Contabilização do Satatus da Configuração de Software
--> Auditoria de Configuração de Software
--> Controle e entrega das releases do software
--> Ferrramentas de gerenciamento da configuração do software
+6 - Gerência de Configuração de Software:  
+-> Gerência dos Processos SCM  
+-> Identificação da Configuração do Software  
+-> Controle de Configuração de Software  
+-> Contabilização do Satatus da Configuração de Software  
+-> Auditoria de Configuração de Software  
+-> Controle e entrega das releases do software  
+-> Ferrramentas de gerenciamento da configuração do software  
 
 
 7 - Gerência de Engenharia de Software:
@@ -39,11 +39,11 @@
 
 
 
-10 - Qualidade de Software:
--> Fundamentos da Qualidade de Software
--> Gerência de processo de qualidade de software
--> Considerações práticas
--> Ferramentas de Qualidade de Software
+10 - Qualidade de Software:  
+-> Fundamentos da Qualidade de Software  
+-> Gerência de processo de qualidade de software  
+-> Considerações práticas  
+-> Ferramentas de Qualidade de Software  
 
 
 11 - Prática Profissional de Engenharia de Software:
