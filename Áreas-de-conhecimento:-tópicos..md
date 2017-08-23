@@ -6,6 +6,16 @@
 
 Ajuda os engenheiros de software a compreender melhor o problema que irão resolver. Inclui um conjunto de tarefas que levam a um entendimento do impacto do software sobre o negócio, do que o cliente precisa e de como os usuários finais irão interagir com a aplicação.
 
+### Sub-tópicos:
+-> Fundamentos de Requisitos de Software.  
+-> Processos de Requisitos.  
+-> Eliciação de Requisitos.  
+-> Análise de Requisitos.  
+-> Especificação de Requisitos.  
+-> Validação de Requisitos.  
+-> Considerações Práticas.  
+-> Ferramentas de requisitos de software.  
+
 ## 2 - Design de Software: 
 
 Os requisitos são analisados para produzir uma descrição da arquitetura do software. Um processo iterativo através do qual os requisitos são traduzidos em documento para construção de software.  
