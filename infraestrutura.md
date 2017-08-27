@@ -5,3 +5,4 @@
 * Trello
 
 ### Ferramenta para desenvolvimento
+* Visual Studio Code
