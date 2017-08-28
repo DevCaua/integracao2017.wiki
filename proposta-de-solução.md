@@ -2,7 +2,8 @@
 Os cursos de graduação nas universidades brasileiras são definidos e detalhados por meio dos seus Projetos Pedagógicos de Curso (PPCs), sendo estes escritos por acadêmicos com termos e linguagem coerentes à ambientação da Academia, tornando-se uma problemática para o público que não pertence a tal ambiente. Apresentamos neste documento uma solução para “Como produzir uma presença na web que seja de fácil consumo pela sociedade correspondente ao Projeto Pedagógico do BES de 2017?”.  
 
 ## Apresentação da Proposta de Solução
-![Proposta de solução](http://imgur.com/KyKVfUT)
+![](https://github.com/Caua539/integracao2017/blob/master/Imagens/propostaSolucuaoIntegracao.PNG)
+
 
 ## Metodologia de Desenvolvimento
 
