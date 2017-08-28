@@ -5,7 +5,17 @@ Os cursos de graduação nas universidades brasileiras são definidos e detalhad
 
 ## Metodologia de Desenvolvimento
 
-## Funcionalidades e Layout
+## Funcionalidades e Layout  
+Acreditamos no potencial de páginas com layout simples e agradabilidade visual, apresentando layout home semelhante às landing pages, poucas cores, simples e que chame a atenção de quem visita para o conteúdo do curso.
+
+Design a ser definido pela equipe de desenvolvimento:
+- Menu Principal: Presente em todas as páginas do site, com link para a Home, O Curso, Estrutura Curricular, Disciplinas e Outras Informações, além de um campo de busca;
+- Home: contendo apresentação do curso, um vídeo introdutório e fotos;
+- O Curso: página explicativa sobre o curso, com os motivos, objetivos, expectativas, princípios, NDE e TCC;
+- Estrutura Curricular: página que apresenta a matriz curricular, fluxo sugerido, distribuição da carga horária;
+- Disciplinas: página que apresenta as disciplinas, oferecendo buscar por termos específicos ou checar as disciplinas pelo fluxo sugerido;
+- Outras Informações: página que trás informações a respeito de estágio não obrigatório, núcleo livre, atividades complementares, tabelas de equivalências com o PPC 2009 e download do PPC;
+
 
 ## Cronograma
 _Este cronograma é uma proposta, apenas. Ou seja, está passível de alteração conforme o projeto se delonga._ 
