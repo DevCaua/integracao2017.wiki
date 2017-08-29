@@ -5,14 +5,13 @@
 * Trello
 
 ### Ferramenta para desenvolvimento
-* Atom
-* Node.js
-* AngularJS
+* Atom  
+* AngularJS  
 
 ### Bibliotecas JS
-* wow.js
-* jQuery
-* Bootstrap
+* wow.js  
+* jQuery  
+* Bootstrap  
 
 ### Bibliotecas CSS
 * font-awesome.css
