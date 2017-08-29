@@ -5,6 +5,13 @@
 * Trello
 
 ### Ferramenta para desenvolvimento
-* Visual Studio Code
+* Atom
 
-### Frameworks JS
+### Bibliotecas JS
+* wow.js
+* jQuery
+* Bootstrap
+
+### Bibliotecas CSS
+* font-awesome.css
+* animate.css
