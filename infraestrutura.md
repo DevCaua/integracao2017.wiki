@@ -6,6 +6,8 @@
 
 ### Ferramenta para desenvolvimento
 * Atom
+* Node.js
+* AngularJS
 
 ### Bibliotecas JS
 * wow.js
