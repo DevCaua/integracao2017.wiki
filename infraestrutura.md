@@ -11,8 +11,8 @@
 ### Bibliotecas JS
 * wow.js  
 * jQuery  
-* Bootstrap  
 
 ### Bibliotecas CSS
 * font-awesome.css
 * animate.css
+* Bootstrap  
