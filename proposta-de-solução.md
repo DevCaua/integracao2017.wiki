@@ -7,6 +7,8 @@ Os cursos de graduação nas universidades brasileiras são definidos e detalhad
 
 ## Metodologia de Desenvolvimento
 ![](https://github.com/Caua539/integracao2017/blob/master/Imagens/MetodologiaDesenvolvimento.jpg)  
+Um Website Desenhado foi criado pro John Furness da Simple Square © 2011 - Todos os direitos reservados.
+
 Seguimos o modelo de desenvolvimento baseado na linha do tempo da imagem acima, significa que temos etapas bem definidas do processo de desenvolvimento da aplicação web, apresentando o desenvolvimento de cada página para recolher feedback e adequar o site às necessidades do patrocinador.  
 
 As etapas são:  
