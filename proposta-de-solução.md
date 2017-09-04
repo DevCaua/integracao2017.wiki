@@ -43,7 +43,7 @@ Os protótipos estão contidos num arquivo separado:
 [Ver protótipos](https://github.com/Caua539/integracao2017/blob/master/Docs/Prot%C3%B3tipos.pdf)
 
 ## Estrutura de Dados para a busca:  
-As páginas do site serão indexadas em um arquivo (até o momento, .json) com a seguinte estrutura:
+As páginas do site serão indexadas em um arquivo (até o momento, .json) com a seguinte estrutura:  
 `[`  
     `{`  
       `"title": "page title",`  
