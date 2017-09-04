@@ -26,12 +26,36 @@ Acreditamos no potencial de páginas com layout simples e agradabilidade visual,
 
 Design a ser definido pela equipe de desenvolvimento:
 - Menu Principal: Presente em todas as páginas do site, com link para a Home, O Curso, Estrutura Curricular, Disciplinas e Outras Informações, além de um campo de busca;
-- Home: contendo apresentação do curso, um vídeo introdutório e fotos;
+- Home: contendo apresentação do curso, uma mídia introdutória(texto, vídeo ou fotos);
 - O Curso: página explicativa sobre o curso, com os motivos, objetivos, expectativas, princípios, NDE e TCC;
 - Estrutura Curricular: página que apresenta a matriz curricular, fluxo sugerido, distribuição da carga horária;
 - Disciplinas: página que apresenta as disciplinas, oferecendo buscar por termos específicos ou checar as disciplinas pelo fluxo sugerido;
 - Outras Informações: página que trás informações a respeito de estágio não obrigatório, núcleo livre, atividades complementares, tabelas de equivalências com o PPC 2009 e download do PPC;
 
+### Wireframe da Home:  
+![Homepage](http://i.imgur.com/njU9r2o.png)
+
+### Wireframe para as outras páginas do site:  
+![Page](http://i.imgur.com/75fhi8Y.png)
+
+## Protótipos  
+Os protótipos estão contidos num arquivo separado:  
+[Ver protótipos](https://github.com/Caua539/integracao2017/blob/master/Docs/Prot%C3%B3tipos.pdf)
+
+## Estrutura de Dados para a busca:  
+As páginas do site serão indexadas em um arquivo (até o momento, .json) com a seguinte estrutura:
+`[`  
+    `{`  
+      `"title": "page title",`  
+      `"url": "/url/this/page.html",`  
+      `"tags": [`  
+        `"tag1",`  
+        `"tag2"`  
+    `],`  
+    `"date": "2017-09-04T00:00:00Z"`  
+  `},`  
+  `//...`  
+`]`  
 
 ## Cronograma
 _Este cronograma é uma proposta, apenas. Ou seja, está passível de alteração conforme o projeto se delonga._ 
