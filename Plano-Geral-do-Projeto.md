@@ -108,6 +108,9 @@ Não foram identificadas organizações com possíveis impactos.
 
 ### 10. Processo  
 
+![](https://github.com/Caua539/integracao2017/blob/master/Imagens/MetodologiaDesenvolvimento.jpg)  
+_Um Website Desenhado foi criado pro John Furness da Simple Square © 2011 - Todos os direitos reservados._
+
 ### 11. Cronograma
 _Este cronograma é uma proposta, apenas. Ou seja, está passível de alteração conforme o projeto se delonga._ 
 #### Sprint 1 (15/08 a 04/09):  
