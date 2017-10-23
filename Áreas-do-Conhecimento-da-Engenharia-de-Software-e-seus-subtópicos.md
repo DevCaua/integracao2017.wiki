@@ -79,7 +79,7 @@ A área de GCS tem como finalidade um conjunto de atividades que são responsáv
 
 A Gerência de engenharia de software tem como objetivo monitorar as atividades, otimizar o uso de recursos e ferramentas de maneira a garantir a entrega do produto de software de acordo com os requisitos mantendo a qualidade e integridade do projeto.
 
-### Subtópicos:
+#### Subtópicos:
 -> Abertura e Definição de Escopo.  
 -> Plano de Projeto de Software.  
 -> Estruturação do Projeto.  
