@@ -19,7 +19,7 @@
 
 * 19. A aplicação web deve ser empacotada em um único arquivo bes.zip. Desempacotar esse arquivo é a única exigência para a implantação da aplicação web. Ou seja, esse arquivo deve conter arquivos html, css e JavaScript, além de arquivos de imagens e outros eventualmente empregados. **OK**
 
-* 21. A aplicação web deverá estar em conformidade com as exigências nacionais de acessibilidade.
+* 21. A aplicação web deverá estar em conformidade com as exigências nacionais de acessibilidade.**OK**
 
 ## Não funcionais:
 * 17. A aplicação web deve se comportar de forma “esperada” pelo menos nas versões mais recentes do Google Chrome, Firefox e Safari. **OK**
