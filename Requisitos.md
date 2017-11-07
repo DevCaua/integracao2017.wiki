@@ -5,9 +5,9 @@
 
 * 07. Todo o conteúdo da aplicação web deverá estar em conformidade com o conteúdo do Projeto Pedagógico. Observe que o Projeto Pedagógico é fixo (não é um documento que “varia” com o tempo). O Projeto Pedagógico também não inclui informações como horários de aulas, docentes de turmas e similares. **OK**
 
-* 08. Todo o conteúdo do projeto pedagógico deverá estar disponível por meio da aplicação web. A aplicação web, contudo, pode conter outras informações (além do conteúdo do Projeto Pedagógico mas que são relevantes para a compreensão do referido projeto).
+* 08. Todo o conteúdo do projeto pedagógico deverá estar disponível por meio da aplicação web. A aplicação web, contudo, pode conter outras informações (além do conteúdo do Projeto Pedagógico mas que são relevantes para a compreensão do referido projeto).**OK**
 
-* 11. O Projeto Pedagógico é composto por disciplinas. Cada disciplina possui ementa (composta por tópicos), bibliografia e condições mínimas, além de pré-requisitos entre elas. Deve ser possível “navegar” por meio dessa estrutura e também consultar informação compatível com essa estrutura. 
+* 11. O Projeto Pedagógico é composto por disciplinas. Cada disciplina possui ementa (composta por tópicos), bibliografia e condições mínimas, além de pré-requisitos entre elas. Deve ser possível “navegar” por meio dessa estrutura e também consultar informação compatível com essa estrutura. **OK**
 
 * 12. A aplicação web deverá permitir a localização de informação por meio de palavras-chave. Por exemplo, a busca por “projeto” deverá localizar elementos associados ao termo “projeto” como as disciplinas pertinentes. Observe que o uso de palavra-chave é diferente de uma simples busca textual. Embora essa busca deve ser contemplada, observe que exige a definição de “sinônimos” e de “ajustes no texto procurado”. Por exemplo, a busca por “projetos” deve retornar tudo o que também é retornado por “projeto” e, nesse caso específico, a versão no plural não está presente no Projeto Pedagógico. **OK**
 
@@ -32,7 +32,7 @@
 ## Restritivos:
 * 02. A aplicação web deve fazer uso de HTML5, CSS e JavaScript a serem executados no navegador (browser). Não é permitido o uso de plugins (por exemplo, Flash, Java, SilverLight, …). **OK**
 
-* 05. A aplicação web não deve fazer uso de serviço remoto e, se for o caso, deverá ser aprovado pelo patrocinador do projeto.
+* 05. A aplicação web não deve fazer uso de serviço remoto e, se for o caso, deverá ser aprovado pelo patrocinador do projeto. **OK**
 
 * 20. O conteúdo da aplicação web deve conter exclusivamente elementos que não exigem o pagamento de royalties ou direitos autorais de qualquer que seja a espécie. Por exemplo, nem toda imagem disponível na internet pode ser obtida. **OK**
 
